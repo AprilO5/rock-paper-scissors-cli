@@ -1,0 +1,15 @@
+{
+  "name": "rock-paper-scissors-cli",
+  "version": "1.0.0",
+  "description": "A CLI Rock Paper Scissors game",
+  "type": "module",
+  "bin": {
+    "rock-paper-scissors": "./bin/index.js"
+  },
+  "scripts": {
+    "start": "node ./bin/index.js"
+  },
+  "dependencies": {
+    "inquirer": "^9.0.0"
+  }
+}
